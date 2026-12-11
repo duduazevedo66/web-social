@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Imagens Salvas{% endblock %}
+{% block content %}
+    <h1>Imagens Salvas</h1>
+    <div id="image-list" style="display: flex; flex-wrap: wrap; gap: 20px;">
+        {% for image in images %}
+            <div class="image" style="width: 200px;">
+                <a href="{{ image.get_absolute_url }}">
+                    <img src="{{ image.image.url }}" style="width: 100%; height: 150px; object-fit: cover;">
+                </a>
+                <div class="info">
+                    <a href="{{ image.get_absolute_url }}" style="font-weight: bold;">{{ image.title }}</a>
+                </div>
+            </div>
+        {% empty %}
+            <p>Nenhuma imagem salva ainda.</p>
+        {% endfor %}
+    </div>
+{% endblock %}

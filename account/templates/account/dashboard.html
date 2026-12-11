@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Meu Painel{% endblock %}
+{% block content %}
+  <h1>Meu Painel</h1>
+  <p>Bem-vindo ao seu painel. Você pode <a href="{% url 'edit' %}">editar seu perfil</a>.</p>
+
+  <h2>Salvar imagens da internet</h2>
+  <p>Arraste o botão abaixo para a barra de favoritos do seu navegador:</p>
+  <p>
+    <a href="{% url 'images:create' %}" class="button" style="background: #12c064; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; display: inline-block; font-weight: bold;">Salvar Imagem</a>
+  </p>
+{% endblock %}

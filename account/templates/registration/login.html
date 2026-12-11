@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Entrar{% endblock %}
+{% block content %}
+    <h1>Entrar</h1>
+    <p>Por favor, use o formulário abaixo para fazer login. Se você não tem uma conta, <a href="{% url 'register' %}">cadastre-se aqui</a>.</p>
+    <form method="post">
+        {{ form.as_p }}
+        {% csrf_token %}
+        <p><input type="submit" value="Entrar"></p>
+    </form>
+{% endblock %}

@@ -1,0 +1,13 @@
+{% load thumbnail %}
+{% for image in images %}
+  <div class="image">
+    <a href="{{ image.get_absolute_url }}">
+      <img src="{% thumbnail image.image 300x300 crop %}" alt="{{ image.title }}">
+    </a>
+    <div class="info">
+      <a href="{{ image.get_absolute_url }}" class="title">{{ image.title }}</a>
+    </div>
+  </div>
+{% endfor %}
+
+<!-- RESPONSÁVEL POR: ser o fragmento HTML reutilizável da listagem — usado tanto na primeira página quanto nas páginas carregadas via AJAX pelo scroll infinito. -->

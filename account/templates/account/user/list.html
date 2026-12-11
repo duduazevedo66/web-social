@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% load thumbnail %}
+{% block title %}Pessoas{% endblock %}
+{% block content %}
+    <h1>Pessoas</h1>
+    <div id="people-list">
+        {% for user in users %}
+            <div class="user" style="display: flex; align-items: center; margin-bottom: 20px;">
+                <a href="{{ user.get_absolute_url }}">
+                    {% if user.profile.photo %}
+                        <img src="{{ user.profile.photo.url }}" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover;">
+                    {% else %}
+                        <div style="width: 80px; height: 80px; background: #ccc; border-radius: 50%; display: inline-block;"></div>
+                    {% endif %}
+                </a>
+                <div class="info" style="margin-left: 15px;">
+                    <a href="{{ user.get_absolute_url }}" style="font-weight: bold; font-size: 18px;">{{ user.get_full_name|default:user.username }}</a>
+                </div>
+            </div>
+        {% endfor %}
+    </div>
+{% endblock %}

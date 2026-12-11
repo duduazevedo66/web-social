@@ -1,0 +1,47 @@
+#bookmarklet {
+    background: #fff;
+    border-bottom: 8px solid #12c064;
+    font-family: "Helvetica Neue", helvetica, arial, sans-serif !important;
+    padding: 10px;
+    overflow: auto;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 999999;
+    width: 400px;
+    max-height: 80vh;
+    display: none;
+}
+
+#bookmarklet h1 {
+    font-size: 20px;
+    font-weight: normal;
+    margin: 0 0 10px 0;
+}
+
+#bookmarklet #close {
+    float: right;
+    font-size: 20px;
+    text-decoration: none;
+    color: #666;
+    margin-top: -5px;
+}
+
+#bookmarklet .images {
+    margin-bottom: 20px;
+    overflow: auto;
+    max-height: 60vh;
+}
+
+#bookmarklet .images img {
+    border: 1px solid #ccc;
+    padding: 3px;
+    margin: 5px;
+    cursor: pointer;
+    max-width: 100%;
+}
+
+#bookmarklet .images img:hover {
+    border: 1px solid #12c064;
+}
